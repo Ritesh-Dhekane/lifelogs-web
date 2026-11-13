@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>LifeLogs</title>
+    <meta
+      name="description"
+      content="A calm, private tracker for your lifts and daily life. Your data stays on your device."
+    />
+    <meta name="theme-color" content="#f5f5f7" />
+    <link rel="icon" href="/lifelogs-web/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/lifelogs-web/apple-touch-icon.png" />
+    <script>
+      // Apply the saved theme before first paint (no flash). Settings own this preference.
+      ;(function () {
+        try {
+          var prefs = JSON.parse(localStorage.getItem('lifelogs-prefs') || '{}')
+          var theme = prefs.theme || {}
+          var mode = theme.mode || 'system'
+          var dark =
+            mode === 'dark' ||
+            (mode === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches)
+          if (dark) document.documentElement.classList.add('dark')
+          if (dark && theme.oled) document.documentElement.classList.add('oled')
+        } catch (e) {}
+      })()
+    </script>
+    <script type="module" crossorigin src="/lifelogs-web/assets/index-NOv3gRUC.js"></script>
+    <link rel="modulepreload" crossorigin href="/lifelogs-web/assets/jsx-runtime-CDmrBqrj.js">
+    <link rel="modulepreload" crossorigin href="/lifelogs-web/assets/days-DrqSd59j.js">
+    <link rel="modulepreload" crossorigin href="/lifelogs-web/assets/dexie-react-hooks-BCfqakaM.js">
+    <link rel="modulepreload" crossorigin href="/lifelogs-web/assets/prefs-BoCB44sO.js">
+    <link rel="stylesheet" crossorigin href="/lifelogs-web/assets/index-78rnL8AX.css">
+  <link rel="manifest" href="/lifelogs-web/manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="/lifelogs-web/registerSW.js"></script></head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

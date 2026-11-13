@@ -1,1 +1,0 @@
-# lifelogs-web
