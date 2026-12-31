@@ -1,1 +1,0 @@
-import{cn as e,jt as t,on as n,sn as r,yr as i}from"./index-ICoRVF-o.js";var a=n();function o(){let n=i();return(0,a.jsx)(`main`,{className:`min-h-svh bg-canvas text-ink`,children:(0,a.jsx)(t,{onStart:t=>{e(t),r(),n(`/`)}})})}export{o as WelcomePage};

@@ -1,0 +1,23 @@
+# LifeLogs
+
+> A private tracker for lifts, spending and home. Your data stays on your device.
+
+LifeLogs is a calm, private tracker for your day. It is for people who want to log workouts, spending and home upkeep without sending that data to a server. It is free and needs no sign-in. Everything is stored in your browser. A demo mode shows made-up data.
+Built by Ritesh Dhekane, a full-stack developer in Pune (https://ritesh-dhekane.github.io/).
+
+## Features
+
+- Lift: body weight, gym workouts, strength stats and progress photos
+- Expenses: spending by category, monthly budgets, bills and subscriptions
+- Home: warranties, expiring documents, vehicles and repeat care
+- Bill scanning on the device and backup to a file
+- Works offline and can be installed on a phone
+
+## Links
+
+- [Open the app](https://ritesh-dhekane.github.io/lifelogs-web/): the tracker
+- [Demo mode](https://ritesh-dhekane.github.io/lifelogs-web/?demo): made-up data
+
+## Author
+
+- [Ritesh Dhekane](https://ritesh-dhekane.github.io/): portfolio
